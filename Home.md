@@ -56,7 +56,26 @@ Note: users in `admin-admin_credentials` cannot be used also in `mysql_users` ta
 
 Semicolon-separated list of hostname:port entries for interfaces on which the admin interface should listen on. Note that this also supports UNIX domain sockets for the cases where the connection is done from an application on the same machine.
 
-Default value: `127.0.0.1:6032`.
+<table>
+    <tr>
+        <td valign="top" rowspan="2"><b>System Variable</b></td>
+        <td><b>Name</b></td>
+        <td>admin-mysql_ifaces</td>
+    </tr>
+    <tr>
+        <td><b>Dynamic</b></td>
+        <td>No</td>
+    </tr>
+    <tr>
+        <td valign="top" rowspan="3"><b>Permitted Values</b></td>
+        <td><b>Type</b></td>
+        <td>String</td>
+    </tr>
+    <tr>
+        <td><b>Default</b></td>
+        <td>127.0.0.1:6032</td>
+    </tr>
+</table>​
 
 Example: `SET admin-mysql_ifaces='127.0.0.1:6032;/tmp/proxysql_admin.sock'`
 
@@ -65,7 +84,26 @@ Example: `SET admin-mysql_ifaces='127.0.0.1:6032;/tmp/proxysql_admin.sock'`
 When this variable is set to true and loaded at runtime, the Admin module does not accept write anymore. This is useful to ensure that ProxySQL is not reconfigured.
 When `admin-read_only=true`, the only way to revert it to false at runtime (and make the Admin module writable again) is to run the command `PROXYSQL READWRITE`.
 
-Default value: `false`
+<table>
+    <tr>
+        <td valign="top" rowspan="2"><b>System Variable</b></td>
+        <td><b>Name</b></td>
+        <td>admin-mysql_ifaces</td>
+    </tr>
+    <tr>
+        <td><b>Dynamic</b></td>
+        <td>No</td>
+    </tr>
+    <tr>
+        <td valign="top" rowspan="3"><b>Permitted Values</b></td>
+        <td><b>Type</b></td>
+        <td>Boolean</td>
+    </tr>
+    <tr>
+        <td><b>Default</b></td>
+        <td>False</td>
+    </tr>
+</table>​
 
 ### `admin-refresh_interval`
 
@@ -73,7 +111,35 @@ The refresh interval (in microseconds) for updates to the query rules statistics
 * too low, because it might affect the overall performance of the proxy
 * too high, because it might affect the correctness of the results
 
-Default value: `2000` (microseconds)
+
+<table>
+    <tr>
+        <td valign="top" rowspan="2"><b>System Variable</b></td>
+        <td><b>Name</b></td>
+        <td>admin-mysql_ifaces</td>
+    </tr>
+    <tr>
+        <td><b>Dynamic</b></td>
+        <td>No</td>
+    </tr>
+    <tr>
+        <td valign="top" rowspan="3"><b>Permitted Values</b></td>
+        <td><b>Type</b></td>
+        <td>Integer (microseconds)</td>
+    </tr>
+    <tr>
+        <td><b>Default</b></td>
+        <td>2000</td>
+    </tr>
+    <tr>
+        <td><b>Minimum</b></td>
+        <td>100</td>
+    </tr>
+    <tr>
+        <td><b>Default</b></td>
+        <td>100000</td>
+    </tr>
+</table>​
 
 ### `admin-stats_credentials`
 
@@ -528,3 +594,4 @@ Default value: `4194304` (bytes, the equivalent of 4 MB)
 If a proxy session (which is a conversation between a MySQL client and a backend MySQL server) has been idle for more than this threshold, the proxy will kill the session.
 
 Default value: `28800000` (miliseconds, the equivalent of 8 hours)
+
