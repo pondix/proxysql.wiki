@@ -123,7 +123,7 @@ The refresh interval (in microseconds) for updates to the query rules statistics
         <td>No</td>
     </tr>
     <tr>
-        <td valign="top" rowspan="3"><b>Permitted Values</b></td>
+        <td valign="top" rowspan="4"><b>Permitted Values</b></td>
         <td><b>Type</b></td>
         <td>Integer (microseconds)</td>
     </tr>
@@ -136,7 +136,7 @@ The refresh interval (in microseconds) for updates to the query rules statistics
         <td>100</td>
     </tr>
     <tr>
-        <td><b>Default</b></td>
+        <td><b>Maximum</b></td>
         <td>100000</td>
     </tr>
 </table>​
