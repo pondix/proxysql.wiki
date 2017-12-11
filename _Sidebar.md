@@ -1,6 +1,5 @@
 - [Installation](#installation)
 - [Service Management](#service-management)
-
 - [Multi-layer configuration system](Multi-layer-configuration-system)  
 - [Servers configuration](Servers-configuration)  
 [2.3 Tables in Admin interface](./Tables-in-Admin-interface)  
