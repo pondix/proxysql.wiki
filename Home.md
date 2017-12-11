@@ -3,6 +3,8 @@
         <td rowspan="2">System Variable</td>
         <td>Name</td>
         <td>admin-admin_credentials</td>
+    </tr>
+    <tr>
         <td>Dynamic</td>
         <td>Yes</td>
     </tr>
