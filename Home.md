@@ -1,6 +1,8 @@
 <table>
     <tr>
-        <td rowspan="3">System Variable</td>
+        <td rowspan="2">System Variable</td>
+        <td>Name</td>
+        <td>admin-admin_credentials</td>
     </tr>
     <tr>
         <td rowspan="3">Permitted Values</td>
@@ -12,7 +14,6 @@
         <td>admin:admin</td>
     </tr>
 </table>​
-
 
 # Global Variables
 
