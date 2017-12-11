@@ -146,7 +146,26 @@ The refresh interval (in microseconds) for updates to the query rules statistics
 This is a list of semi-colon separated `user:password` pairs that defines the read-only credentials for connecting to the admin interface. These are not allowed updates to internal data structures such as the list of MySQL backend servers (or hostgroups), query rules, etc. They only allow readings from the statistics and monitoring tables (the other tables are not only even visible).
 Note: users in `admin-stats_credentials` cannot be used also in `mysql_users` table.
 
-Default value: `stats:stats`
+<table>
+    <tr>
+        <td valign="top" rowspan="2"><b>System Variable</b></td>
+        <td><b>Name</b></td>
+        <td>admin-stats_credentials</td>
+    </tr>
+    <tr>
+        <td><b>Dynamic</b></td>
+        <td>Yes</td>
+    </tr>
+    <tr>
+        <td valign="top" rowspan="4"><b>Permitted Values</b></td>
+        <td><b>Type</b></td>
+        <td>String</td>
+    </tr>
+    <tr>
+        <td><b>Default</b></td>
+        <td>stats:stats</td>
+    </tr>
+</table>​
 
 ### `admin-telnet_admin_ifaces`
 
