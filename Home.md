@@ -35,7 +35,7 @@ Note: users in `admin-admin_credentials` cannot be used also in `mysql_users` ta
     <tr>
         <td valign="top" rowspan="2"><b>System Variable</b></td>
         <td><b>Name</b></td>
-        <td>`admin-admin_credentials`</td>
+        <td>admin-admin_credentials</td>
     </tr>
     <tr>
         <td><b>Dynamic</b></td>
