@@ -1,20 +1,20 @@
 <table>
     <tr>
-        <td rowspan="2">System Variable</td>
-        <td>Name</td>
+        <td rowspan="2"><b>System Variable</b></td>
+        <td><b>Name</b></td>
         <td>admin-admin_credentials</td>
     </tr>
     <tr>
-        <td>Dynamic</td>
+        <td><b>Dynamic</b></td>
         <td>Yes</td>
     </tr>
     <tr>
-        <td rowspan="3">Permitted Values</td>
-        <td>Type</td>
+        <td rowspan="3"><b>Permitted Values</b></td>
+        <td><b>Type</b></td>
         <td>String</td>
     </tr>
     <tr>
-        <td>Default</td>
+        <td><b>Default</b></td>
         <td>admin:admin</td>
     </tr>
 </table>​
