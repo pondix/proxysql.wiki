@@ -1,6 +1,6 @@
 <table>
     <tr>
-        <td rowspan="2"><b>System Variable</b></td>
+        <td valign="top" rowspan="2"><b>System Variable</b></td>
         <td><b>Name</b></td>
         <td>admin-admin_credentials</td>
     </tr>
@@ -9,7 +9,7 @@
         <td>Yes</td>
     </tr>
     <tr>
-        <td rowspan="3"><b>Permitted Values</b></td>
+        <td valign="top" rowspan="3"><b>Permitted Values</b></td>
         <td><b>Type</b></td>
         <td>String</td>
     </tr>
