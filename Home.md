@@ -2,7 +2,7 @@ Welcome to the ProxySQL wiki!
 
 [1.1 Installation](#installation)  
 [1.2 Service Management](#service-management)
------------------------------------------------
+
 [2.1 Multi-layer configuration system](Multi-layer-configuration-system)  
 [2.2 Servers configuration](Servers-configuration)  
 [2.3 Tables in Admin interface](./Tables-in-Admin-interface)  
