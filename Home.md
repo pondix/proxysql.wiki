@@ -101,7 +101,7 @@ When `admin-read_only=true`, the only way to revert it to false at runtime (and 
     </tr>
     <tr>
         <td><b>Default</b></td>
-        <td>False</td>
+        <td>false</td>
     </tr>
 </table>​
 
@@ -196,7 +196,7 @@ This variable displays ProxySQL version. This variable is read only.
     </tr>
     <tr>
         <td><b>Read Only</b></td>
-        <td>True</td>
+        <td>true</td>
     </tr>
 </table>​
 
