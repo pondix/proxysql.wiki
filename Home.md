@@ -1,6 +1,6 @@
 <table>
     <tr>
-        <td rowspan="2">System Variable</td>
+        <td colspan="3" rowspan="2">System Variable</td>
     </tr>
     <tr>
         <td rowspan="3">Permitted Values</td>
