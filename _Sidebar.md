@@ -1,7 +1,7 @@
 - [Installation](#installation)
 - [Service Management](#service-management)
 - [Multi-layer configuration system](Multi-layer-configuration-system)
-- [Servers configuration](Servers-configuration)
+-- [Servers configuration](Servers-configuration)
 - [Tables in Admin interface](./Tables-in-Admin-interface)
 - [Tables in main database (config)](Tables-in-main-database-(config))
 - [Tables in disk database (disk)](Tables-in-disk-database-(disk))
