@@ -1,3 +1,18 @@
+<table>
+    <tr>
+        <td rowspan="2">System Variable</td>
+    </tr>
+    <tr>
+        <td rowspan="3">Permitted Values</td>
+        <td>Type</td>
+        <td>String</td>
+    </tr>
+    <tr>
+        <td>Default</td>
+        <td>admin:admin</td>
+    </tr>
+</table>​
+
 # Global Variables
 
 The behaviour of ProxySQL can be tweaked using global variables. These can be configured in 2 ways:
