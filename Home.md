@@ -1,8 +1,8 @@
 Welcome to the ProxySQL wiki!
 
 #### Basic configuration
-[1.1 Installation](#installation)  
-[1.2 Service Management](#service-management)
+- [1.1 Installation](#installation)  
+- [1.2 Service Management](#service-management)
 
 [2.1 Multi-layer configuration system](Multi-layer-configuration-system)  
 [2.2 Servers configuration](Servers-configuration)  
