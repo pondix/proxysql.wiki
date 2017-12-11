@@ -1,8 +1,8 @@
-- [Installation](#installation)  
+- [Installation](#installation)
 - [Service Management](#service-management)
 
 - [Multi-layer configuration system](Multi-layer-configuration-system)  
-[2.2 Servers configuration](Servers-configuration)  
+- [Servers configuration](Servers-configuration)  
 [2.3 Tables in Admin interface](./Tables-in-Admin-interface)  
 [2.4 Tables in main database (config)](Tables-in-main-database-(config))  
 &nbsp;&nbsp;[Runtime tables](Tables-in-main-database-(config)#runtime-tables)  
