@@ -1,6 +1,7 @@
 Installation:
 - [Installation](#installation)  
 - [Service Management](#service-management)
+
 Admin Interface:
 - [2.1 Multi-layer configuration system](Multi-layer-configuration-system)  
 [2.2 Servers configuration](Servers-configuration)  
