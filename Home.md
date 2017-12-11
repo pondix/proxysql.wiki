@@ -1,5 +1,6 @@
 Welcome to the ProxySQL wiki!
 
+##### Basic configuration
 [1.1 Installation](#installation)  
 [1.2 Service Management](#service-management)
 
