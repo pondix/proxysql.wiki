@@ -88,11 +88,11 @@ When `admin-read_only=true`, the only way to revert it to false at runtime (and 
     <tr>
         <td valign="top" rowspan="2"><b>System Variable</b></td>
         <td><b>Name</b></td>
-        <td>admin-mysql_ifaces</td>
+        <td>admin-read_only</td>
     </tr>
     <tr>
         <td><b>Dynamic</b></td>
-        <td>No</td>
+        <td>Yes</td>
     </tr>
     <tr>
         <td valign="top" rowspan="3"><b>Permitted Values</b></td>
@@ -116,11 +116,11 @@ The refresh interval (in microseconds) for updates to the query rules statistics
     <tr>
         <td valign="top" rowspan="2"><b>System Variable</b></td>
         <td><b>Name</b></td>
-        <td>admin-mysql_ifaces</td>
+        <td>admin-refresh_interval</td>
     </tr>
     <tr>
         <td><b>Dynamic</b></td>
-        <td>No</td>
+        <td>Yes</td>
     </tr>
     <tr>
         <td valign="top" rowspan="4"><b>Permitted Values</b></td>
