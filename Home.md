@@ -31,10 +31,10 @@ Next, we're going to explain each type of variable in detail.
 This is a list of semi-colon separated `user:password` pairs, that can be used to authenticate to the admin interface with read-write rights. For read-only credentials that can be used to connect to the admin, see the variable `admin-stats_credentials`. Note that the admin interface listens on a separate port from the main ProxySQL thread. This port is controlled through the variable `admin-mysql_ifaces`.
 Note: users in `admin-admin_credentials` cannot be used also in `mysql_users` table.
 
-*Variable* | *Name* | `admin-admin_credentials`
-*Variable* | *Dynamic* | `Yes`
-*Permitted Values* | *Type* | `String`
-*Permitted Values* | *Default* | `admin:admin`
+| *Variable | *Name* | admin-admin_credentials |
+| *Variable | *Dynamic* | Yes |
+| *Permitted Values* | *Type* | String |
+| *Permitted Values* | *Default* | admin:admin |
 
 ### `admin-mysql_ifaces`
 
