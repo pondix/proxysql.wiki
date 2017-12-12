@@ -324,26 +324,131 @@ Be careful about tweaking this parameter - a value that is too high can signific
 
 The timeout for a single attempt at connecting to a backend server from the proxy. If this fails, according to the other parameters, the attempt will be retried until too many errors per second are generated (and the server is automatically shunned) or until the final cut-off is reached and an error is returned to the client (see `mysql-connect_timeout_server_max`).
 
-Default value: `1000` (milliseconds, the equivalent of 1 second)
+<table>
+    <tr>
+        <td valign="top" rowspan="2"><b>System Variable</b></td>
+        <td><b>Name</b></td>
+        <td>mysql-connect_timeout_server</td>
+    </tr>
+    <tr>
+        <td><b>Dynamic</b></td>
+        <td>Yes</td>
+    </tr>
+    <tr>
+        <td valign="top" rowspan="4"><b>Permitted Values</b></td>
+        <td><b>Type</b></td>
+        <td>Integer (milliseconds)</td>
+    </tr>
+    <tr>
+        <td><b>Default</b></td>
+        <td>1000</td>
+    </tr>
+    <tr>
+        <td><b>Minimum</b></td>
+        <td>10</td>
+    </tr>
+    <tr>
+        <td><b>Maximum</b></td>
+        <td>120000</td>
+    </tr>
+</table>​
 
 ### `mysql-connect_timeout_server_max`
 
-The timeout for connecting to a backend server from the proxy. When this timeout is reached, an error is returned to the client with code #28000 and the message "Max connect timeout reached while reaching hostgroup...".
+The timeout for connecting to a backend server from the proxy. When this timeout is reached, an error is returned to the client with code #28000 and the message "Max connect timeout reached while reaching hostgroup...". 
+
 See also [mysql-shun_recovery_time_sec](#mysql-shun_recovery_time_sec)
 
-Default value: `10000` (milliseconds, the equivalent of 10 seconds)
+<table>
+    <tr>
+        <td valign="top" rowspan="2"><b>System Variable</b></td>
+        <td><b>Name</b></td>
+        <td>mysql-connect_timeout_server_max</td>
+    </tr>
+    <tr>
+        <td><b>Dynamic</b></td>
+        <td>Yes</td>
+    </tr>
+    <tr>
+        <td valign="top" rowspan="4"><b>Permitted Values</b></td>
+        <td><b>Type</b></td>
+        <td>Integer (milliseconds)</td>
+    </tr>
+    <tr>
+        <td><b>Default</b></td>
+        <td>10000</td>
+    </tr>
+    <tr>
+        <td><b>Minimum</b></td>
+        <td>10</td>
+    </tr>
+    <tr>
+        <td><b>Maximum</b></td>
+        <td>3600000</td>
+    </tr>
+</table>​
 
 ### `mysql-connection_max_age_ms`
 
 When `mysql-connection_max_age_ms` is set to a value greater than 0, inactive connections in the connection pool (therefore not currently used by any session) are closed if they were created more than `mysql-connection_max_age_ms` milliseconds ago. By default, connections aren't closed based on their age.
 
-Default value: 0 (milliseconds)
+<table>
+    <tr>
+        <td valign="top" rowspan="2"><b>System Variable</b></td>
+        <td><b>Name</b></td>
+        <td>mysql-connection_max_age_ms</td>
+    </tr>
+    <tr>
+        <td><b>Dynamic</b></td>
+        <td>Yes</td>
+    </tr>
+    <tr>
+        <td valign="top" rowspan="4"><b>Permitted Values</b></td>
+        <td><b>Type</b></td>
+        <td>Integer (milliseconds)</td>
+    </tr>
+    <tr>
+        <td><b>Default</b></td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td><b>Minimum</b></td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td><b>Maximum</b></td>
+        <td>86400000</td>
+    </tr>
+</table>​
 
 ### `mysql-default_charset`
 
 The default server charset to be used in the communication with the MySQL clients. Note that this is the defult for client connections, not for backend connections.
 
-Default value: `utf8`
+<table>
+    <tr>
+        <td valign="top" rowspan="2"><b>System Variable</b></td>
+        <td><b>Name</b></td>
+        <td>admin-version</td>
+    </tr>
+    <tr>
+        <td><b>Dynamic</b></td>
+        <td>No</td>
+    </tr>
+    <tr>
+        <td valign="top" rowspan="4"><b>Permitted Values</b></td>
+        <td><b>Type</b></td>
+        <td>String</td>
+    </tr>
+    <tr>
+        <td><b>Default</b></td>
+        <td>utf8</td>
+    </tr>
+    <tr>
+        <td><b>Valid Values</b></td>
+        <td>See https://dev.mysql.com/doc/refman/5.7/en/charset-charsets.html</td>
+    </tr>
+</table>​
 
 ### `mysql-default_max_latency_ms`
 
