@@ -446,7 +446,7 @@ The default server charset to be used in the communication with the MySQL client
     </tr>
     <tr>
         <td><b>Valid Values</b></td>
-        <td>See <a href="https://dev.mysql.com/doc/refman/5.7/en/charset-charsets.html">MySQL Charsets</a></td>
+        <td>Run "select * from mysql_collations;" in the Admin interface to view the full list</td>
     </tr>
 </table>​
 
@@ -454,7 +454,34 @@ The default server charset to be used in the communication with the MySQL client
 
 ProxySQL uses a mechanism to automatically ignore hosts if their latency is excessive. Note that hosts are not disabled, but only ignored: in other words, ProxySQL will prefer hosts with a smaller latency. It is possible to configure the maximum latency for each backend from `mysql_users` table, column `max_latency_ms`. If `mysql_users`.`max_latency_ms` is 0, the default value `mysql-default_max_latency_ms` applies.
 
-Default: 1000 (millisecond)
+<table>
+    <tr>
+        <td valign="top" rowspan="2"><b>System Variable</b></td>
+        <td><b>Name</b></td>
+        <td>mysql-default_max_latency_ms</td>
+    </tr>
+    <tr>
+        <td><b>Dynamic</b></td>
+        <td>Yes</td>
+    </tr>
+    <tr>
+        <td valign="top" rowspan="4"><b>Permitted Values</b></td>
+        <td><b>Type</b></td>
+        <td>Integer (milliseconds)</td>
+    </tr>
+    <tr>
+        <td><b>Default</b></td>
+        <td>1000</td>
+    </tr>
+    <tr>
+        <td><b>Minimum</b></td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td><b>Maximum</b></td>
+        <td>1728000000</td>
+    </tr>
+</table>​
 
 Note: due to a limitation in SSL implementation, it is recommended to increase `mysql-default_max_latency_ms` if using SSL.
 
