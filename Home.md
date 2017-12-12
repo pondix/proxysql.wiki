@@ -446,7 +446,7 @@ The default server charset to be used in the communication with the MySQL client
     </tr>
     <tr>
         <td><b>Valid Values</b></td>
-        <td>See https://dev.mysql.com/doc/refman/5.7/en/charset-charsets.html</td>
+        <td>See <a href="MySQL Charsets">https://dev.mysql.com/doc/refman/5.7/en/charset-charsets.html</a></td>
     </tr>
 </table>​
 
