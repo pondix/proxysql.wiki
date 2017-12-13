@@ -1674,8 +1674,9 @@ Although, RE2 doesn't support both *CASELESS* and *GLOBAL* at the same time if t
         <td colspan="2">Integer</td>
     </tr>
     <tr>
-        <td colspan="2"><b>Default</b></td>
-        <td>1</td>
+        <td><b>Default</b></td>
+        <td><b>PCRE</b></td>
+        <td colspan="2">1</td>
     </tr>
     <tr>
         <td valign="top" rowspan="2"><b>Valid Values</b></td>
