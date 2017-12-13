@@ -1662,19 +1662,19 @@ Although, RE2 doesn't support both *CASELESS* and *GLOBAL* at the same time if t
     <tr>
         <td valign="top" rowspan="2"><b>System Variable</b></td>
         <td><b>Name</b></td>
-        <td>mysql-query_processor_regex</td>
+        <td colspan="2">mysql-query_processor_regex</td>
     </tr>
     <tr>
         <td><b>Dynamic</b></td>
-        <td>Yes</td>
+        <td colspan="2">Yes</td>
     </tr>
     <tr>
         <td valign="top" rowspan="5"><b>Permitted Values</b></td>
         <td><b>Type</b></td>
-        <td>Integer</td>
+        <td colspan="2">Integer</td>
     </tr>
     <tr>
-        <td><b>Default</b></td>
+        <td colspan="2"><b>Default</b></td>
         <td>1</td>
     </tr>
     <tr>
