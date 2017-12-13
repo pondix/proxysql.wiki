@@ -779,8 +779,7 @@ Threshold for counting queries passing through the proxy as 'slow'. The total nu
 
 ### `mysql-max_allowed_packet`
 
-`mysql-max_allowed_packet` defines the maximum size of a single packet/command received by the client.  
-It mimic the behavior of mysqld's [max_allowed_packet](http://dev.mysql.com/doc/refman/5.7/en/server-system-variables.html#sysvar_max_allowed_packet)  
+`mysql-max_allowed_packet` defines the maximum size of a single packet/command received by the client. It mimics the behavior of mysqld's [max_allowed_packet](http://dev.mysql.com/doc/refman/5.7/en/server-system-variables.html#sysvar_max_allowed_packet)  
 
 <table>
     <tr>
@@ -1679,6 +1678,7 @@ Although, RE2 doesn't support both *CASELESS* and *GLOBAL* at the same time if t
         <td>1</td>
     </tr>
     <tr>
+        <td valign="top" rowspan="2"><b>Valid Values</b></td>
         <td><b>PCRE</b></td>
         <td>1</td>
     </tr>
